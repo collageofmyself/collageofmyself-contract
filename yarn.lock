@@ -1154,7 +1154,7 @@
   resolved "https://registry.yarnpkg.com/@noble/hashes/-/hashes-1.4.0.tgz#45814aa329f30e4fe0ba49426f49dfccdd066426"
   integrity sha512-V1JJ1WTRUqHHrOSh597hURcMqVKVGL/ea3kv0gSnEdsEZ0/+VyPghM1lMNGc00z7CIQorSvbKpuJkxvuHbvdbg==
 
-"@noble/hashes@1.8.0", "@noble/hashes@^1.4.0", "@noble/hashes@^1.8.0", "@noble/hashes@~1.8.0":
+"@noble/hashes@1.8.0", "@noble/hashes@^1.4.0", "@noble/hashes@^1.8.0":
   version "1.8.0"
   resolved "https://registry.yarnpkg.com/@noble/hashes/-/hashes-1.8.0.tgz#cee43d801fcef9644b11b8194857695acd5f815a"
   integrity sha512-jCs9ldd7NwzpgXDIf6P3+NrHh9/sD6CQdxHyjQI+h/6rDNo88ypBxxz45UDuZHz9r3tNz7N/VInSVoVdtXEI4A==
@@ -1163,6 +1163,11 @@
   version "2.2.0"
   resolved "https://registry.yarnpkg.com/@noble/hashes/-/hashes-2.2.0.tgz#22da1d16a469954fce877055d559900a6c73b63b"
   integrity sha512-IYqDGiTXab6FniAgnSdZwgWbomxpy9FtYvLKs7wCUs2a8RkITG+DFGO1DM9cr+E3/RgADRpFjrKVaJ1z6sjtEg==
+
+"@noble/hashes@~1.8.0":
+  version "1.8.2"
+  resolved "https://registry.yarnpkg.com/@noble/hashes/-/hashes-1.8.2.tgz#70f1db669b395da9ecec989d080dcca2dedd3f7c"
+  integrity sha512-VikVyIydzTgljeRv24Tm3dC6OlUzV9maz6WNtXgNsXXqSWsLggZ5SiVRjnIOuPIscCxpV/8PszvRW2mpsVgKBA==
 
 "@nodelib/fs.scandir@2.1.5":
   version "2.1.5"
@@ -1248,11 +1253,11 @@
     "@nomicfoundation/hardhat-utils" "^5.1.0"
 
 "@nomicfoundation/hardhat-ethers-chai-matchers@^3.0.0":
-  version "3.0.13"
-  resolved "https://registry.yarnpkg.com/@nomicfoundation/hardhat-ethers-chai-matchers/-/hardhat-ethers-chai-matchers-3.0.13.tgz#97b085c7cd4de9aa8142aadf2d5f4de2095a247b"
-  integrity sha512-1YS8M0dByQX6rKbEZj7m1N+zbPaIRw1FiurYPzJDBkTDFTUN+iywkG9S9GctxBQMJrhZLWkAcnJ4bkN45fHRJA==
+  version "3.0.14"
+  resolved "https://registry.yarnpkg.com/@nomicfoundation/hardhat-ethers-chai-matchers/-/hardhat-ethers-chai-matchers-3.0.14.tgz#5d92857f3e941e0740c9f28bdf72876a6b5ad6f3"
+  integrity sha512-skvMsKD2DB2QQf3GvHxF5/U9OM1Az29k2t0q5qrj/pOBotO+ZN5kEq6R2giuXb1bryXhqfdtwpeUyHQNk67ygA==
   dependencies:
-    "@nomicfoundation/hardhat-utils" "^5.0.0"
+    "@nomicfoundation/hardhat-utils" "^5.4.0"
     "@types/chai-as-promised" "^8.0.1"
     chai-as-promised "^8.0.0"
     deep-eql "^5.0.1"
@@ -1280,20 +1285,6 @@
     tsx "^4.23.1"
     zod "^3.23.8"
 
-"@nomicfoundation/hardhat-utils@^5.0.0":
-  version "5.1.2"
-  resolved "https://registry.yarnpkg.com/@nomicfoundation/hardhat-utils/-/hardhat-utils-5.1.2.tgz#e6e779bef7a421b4539ac85cb3d51fc0d094cbcc"
-  integrity sha512-KA1s8zKGjf0YLQ5fK070NdzsJ4XGYYYcUW6zaugmSfjgmYxISXjbCWNHWryGz0EgJzU65UH6n3G2tNgKE+lGJQ==
-  dependencies:
-    "@streamparser/json-node" "^0.0.26"
-    env-paths "^4.0.0"
-    ethereum-cryptography "^3.0.0"
-    fast-equals "^6.0.0"
-    json-stream-stringify "^3.1.7"
-    micro-eth-signer "^0.19.0"
-    rfdc "^1.3.1"
-    undici "^7.29.0"
-
 "@nomicfoundation/hardhat-utils@^5.1.0", "@nomicfoundation/hardhat-utils@^5.1.1", "@nomicfoundation/hardhat-utils@^5.2.0":
   version "5.2.0"
   resolved "https://registry.yarnpkg.com/@nomicfoundation/hardhat-utils/-/hardhat-utils-5.2.0.tgz#8573780446d3f666873f794c7605a73efee88455"
@@ -1312,6 +1303,20 @@
   version "5.3.0"
   resolved "https://registry.yarnpkg.com/@nomicfoundation/hardhat-utils/-/hardhat-utils-5.3.0.tgz#29d9954c32220a4ca238fdbc1f16bba3ae70c8f9"
   integrity sha512-FBnklEGRjyGIBcXzgai4q7H6SdkMlMJenMPM1iJATa0mU2gGL/kton0qnJyJ3elXCUY2OMT+cVZbelbNTjOYKg==
+  dependencies:
+    "@streamparser/json-node" "^0.0.26"
+    env-paths "^4.0.0"
+    ethereum-cryptography "^3.0.0"
+    fast-equals "^6.0.0"
+    json-stream-stringify "^3.1.7"
+    micro-eth-signer "^0.19.0"
+    rfdc "^1.3.1"
+    undici "^7.29.0"
+
+"@nomicfoundation/hardhat-utils@^5.4.0":
+  version "5.4.0"
+  resolved "https://registry.yarnpkg.com/@nomicfoundation/hardhat-utils/-/hardhat-utils-5.4.0.tgz#3be51513ea5d017f6ce337fe3474ce38dfa53367"
+  integrity sha512-YdB0VbhQ21xqHXerrf6qUcwJx6OJZIFKHZMhJRYrxmR4QfqEaxwmcr1P94/7M31qxNsjDS8CiiXRjJU/lNJpgA==
   dependencies:
     "@streamparser/json-node" "^0.0.26"
     env-paths "^4.0.0"
@@ -3514,9 +3519,9 @@ fast-diff@^1.1.2, fast-diff@^1.2.0:
   integrity sha512-VxPP4NqbUjj6MaAOafWeUn2cXWLcCtljklUtZf0Ind4XQ+QPtmA0b18zZy0jIQx+ExRVCR/ZQpBmik5lXshNsw==
 
 fast-equals@^6.0.0:
-  version "6.4.1"
-  resolved "https://registry.yarnpkg.com/fast-equals/-/fast-equals-6.4.1.tgz#9a649a0e884197163b03ad95d353d72c9e95af47"
-  integrity sha512-qHLxdeRmasP83VXLGXCyUh7D2bo2WFI/IEB+T0WSf3mwuTD2A5F+HQQmeF+UXCfuLPmqUNYcFJjwAN9JabA6+Q==
+  version "6.4.3"
+  resolved "https://registry.yarnpkg.com/fast-equals/-/fast-equals-6.4.3.tgz#6239306feec3e252d316a85e2701890b66dde906"
+  integrity sha512-dn8YBkGiKgFpSyBywebzp7gOG/gTOTTxuFVTyaTM8QtDwUimT/vB5CIOhXYO7abvEXQ5yUAInd79VT7XFNcpcw==
 
 fast-glob@^3.0.3:
   version "3.3.3"
@@ -6357,9 +6362,9 @@ undici-types@~8.9.0:
   integrity sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==
 
 undici@^7.29.0:
-  version "7.30.2"
-  resolved "https://registry.yarnpkg.com/undici/-/undici-7.30.2.tgz#26c6acb0ffe838f823511f8cb79a8d530652135e"
-  integrity sha512-mLyPQnHwUxaM/rideoK/+KL8DaAJLRl4aBCfmX444aCSLnIaomqPLtNRe2jdCYcsk5wZzXrDIQC8ZeYNRAYyIA==
+  version "7.30.5"
+  resolved "https://registry.yarnpkg.com/undici/-/undici-7.30.5.tgz#5630498632aa706a0705e650f5cd704020a4b217"
+  integrity sha512-i3Q7zyqV+qOwVSWUtILr0mXTQt0oUevFobbyCKiQ2MZKgYufbel4+RtdTcfvFt89g0kIaLkTzuYsNZNrUNnwHA==
 
 undici@^8.3.0:
   version "8.9.0"
