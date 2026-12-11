@@ -3519,9 +3519,9 @@ fast-diff@^1.1.2, fast-diff@^1.2.0:
   integrity sha512-VxPP4NqbUjj6MaAOafWeUn2cXWLcCtljklUtZf0Ind4XQ+QPtmA0b18zZy0jIQx+ExRVCR/ZQpBmik5lXshNsw==
 
 fast-equals@^6.0.0:
-  version "6.4.4"
-  resolved "https://registry.yarnpkg.com/fast-equals/-/fast-equals-6.4.4.tgz#688eef249d5c05c25b5dcdf1413dbb563ab23b87"
-  integrity sha512-/vnng5tjhhCKynETvbDGPQi8hYr1owoZLZZTjQ9+xnTKC55Fhz1MQBo79O4vyaFI3kR8AfkN1BpLpGq8LGPkkQ==
+  version "6.4.3"
+  resolved "https://registry.yarnpkg.com/fast-equals/-/fast-equals-6.4.3.tgz#6239306feec3e252d316a85e2701890b66dde906"
+  integrity sha512-dn8YBkGiKgFpSyBywebzp7gOG/gTOTTxuFVTyaTM8QtDwUimT/vB5CIOhXYO7abvEXQ5yUAInd79VT7XFNcpcw==
 
 fast-glob@^3.0.3:
   version "3.3.3"
