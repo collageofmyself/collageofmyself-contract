@@ -1,5 +1,11 @@
 # Collage of Myself
 
+The ERC-721 contract behind [Collage of Myself](https://collageofmyself.com/), a collection of 500 generative collage portraits on Polygon.
+
+- [Browse all 500 artworks](https://collageofmyself.com/nft/)
+- [Trait counts and dataset](https://collageofmyself.com/nft/traits)
+- [About the project](https://collageofmyself.com/about)
+
 ## Smart Contract Information
 
 This smart contract is using the ERC721 standard
